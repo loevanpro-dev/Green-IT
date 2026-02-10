@@ -1,0 +1,1 @@
+GET https://your-azure-function-url.azurewebsites.net/api/http_trigger?code=YOUR_AZURE_FUNCTION_KEY_HERE
